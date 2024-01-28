@@ -8,4 +8,6 @@
 | Felipe Valencia                   | jf.valencia23@uniandes.edu.co     |
 | Nicolás Potier Anzola             | n.potier@uniandes.edu.co          |
 
+## Semana 1
+[Historias de usuario de Arquitectura (ASR's)](./asr-sem1)
 
