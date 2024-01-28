@@ -1,4 +1,4 @@
-## Proyecto **SportApp** Arquitecturas ágiles de software
+## Proyecto **SportApp** - Arquitecturas ágiles de software
 ### Integrantes
 
 | Nombre                            | Correo                            |
