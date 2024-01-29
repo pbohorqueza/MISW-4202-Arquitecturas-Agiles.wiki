@@ -1,0 +1,1 @@
+Como usuario deportista con plan intermedio cuando participe en un evento masivo dado que el sistema opere en alta demanda quiero que se monitoree mi estado físico para recibir alertas respecto a mi entrenamiento. Esto debe suceder en menos de 4 segundos
