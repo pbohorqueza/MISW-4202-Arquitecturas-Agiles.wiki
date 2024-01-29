@@ -1,0 +1,2 @@
+## Descripción
+Como Usuario deportista con plan Intermedio Cuando me encuentre en una sesión de entrenamiento Dado que el sistema opera normalmente quiero que se monitoree mi estado físico  para recibir alertas si se detecta una situación de riesgo y detener la sesión. Esto debe suceder en menos de dos segundos.
