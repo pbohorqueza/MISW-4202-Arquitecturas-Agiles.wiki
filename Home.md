@@ -9,5 +9,5 @@
 | Nicolás Potier Anzola             | n.potier@uniandes.edu.co          |
 
 ## Semana 1
-[Historias de usuario de Arquitectura (ASR's)](./asr-sem1)
+[Historias de usuario de Arquitectura (ASR's)](./ASR-‐--Semana-1)
 
