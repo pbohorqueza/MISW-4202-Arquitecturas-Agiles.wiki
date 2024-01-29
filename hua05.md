@@ -1,0 +1,1 @@
+Como usuario deportista con plan intermedio cuando realice una sesión de entrenamiento dado que el sistema opere normalmente quiero que se monitoreen constantemente los objetivos de la sesión para que en caso de ser necesario los objetivos se vuelvan a calcular automáticamente. Esto debe suceder en menos de 4 segundos. 
