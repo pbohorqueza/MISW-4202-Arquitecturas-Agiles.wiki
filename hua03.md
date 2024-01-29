@@ -1,0 +1,1 @@
+Como usuario deportista con plan básico cuando haya ingresado mi información básica dado que el sistema opera normalmente quiero recibir notificaciones de eventos cercanos a mi lugar de residencia para así estar informado y participar en estos. Esto debe suceder en menos de 2 segundos.
