@@ -1,0 +1,2 @@
+## Descripción
+Como usuario deportista con plan premium Cuando seleccione la opción de calendario Dado que el sistema opera normalmente quiero agendar una cita virtual con un entrenador para analizar en mayor detalle mis objetivos y evolución. Esto debe suceder en menos de dos segundos.
