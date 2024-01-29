@@ -1,0 +1,1 @@
+Como Usuario deportista con plan Intermedio Cuando me encuentre en un evento masivo Dado que el sistema opera en alta demanda quiero que se monitoree mi estado físico de salud para recibir alertas si se detecta una situación anormal. Esto debe suceder hasta con 1000 usuarios simultáneamente durante 1 hora.
