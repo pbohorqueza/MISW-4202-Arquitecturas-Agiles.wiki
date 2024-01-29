@@ -1,1 +1,2 @@
+## Descripción
 Como Usuario deportista con plan Premium Cuando ingrese a una sesión virtual Dado que el sistema opera con alta demanda quiero poder comunicarme con el entrenador con una conexión fluida para recibir retroalimentación profesional de mi plan de entrenamiento. Esto debe suceder el 100% de las veces. 
