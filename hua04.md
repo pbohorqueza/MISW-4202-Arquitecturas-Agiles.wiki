@@ -1,1 +1,2 @@
+## Descripción
 Como usuario deportista con plan básico, cuando haya terminado una sesión de entrenamiento o ejercicio dado que el sistema opera normalmente quiero visualizar los indicadores de salud como FTP y VO2 actualizados para poder monitorear los resultados después de cada entrenamiento o ejercicio realizado. Esto debe suceder en menos de 3 segundos.
