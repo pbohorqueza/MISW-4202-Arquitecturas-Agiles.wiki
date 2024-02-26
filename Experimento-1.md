@@ -131,6 +131,8 @@ Jonathan Neal | 2024-02-26T04:21:44 | 39 | 2024-02-18T21:16:31.195975 | 2024-02-
 
 ## Segundo recorset de datos
 
+El segundo recordset de 50 peticiones arroja 5 errores con los siguientes promedios (en milisegundos):
+
 promedio latencia errores | promedio latencia total
 | -- | --
 20.17315556|20.36004
