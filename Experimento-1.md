@@ -1,6 +1,6 @@
 ## Análisis y resultados experimento 1
 
-El log generado en el experimento puede ser consultado en la dirección:
+Link al servidor EC2 donde se pueden visualizar los logs:
 
 http://ec2-35-170-224-6.compute-1.amazonaws.com:3000/logs
 
