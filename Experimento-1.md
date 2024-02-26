@@ -22,3 +22,39 @@ El detalle de cada log de error tiene el siguiente formato en json:
     "status-timestamp": "2024-02-26 04:23:45.286795"
 }
 ```
+
+Para las rspuestas correctas se produce el siguiente log:
+
+```
+{
+    "data": {
+      "deporte": {
+        "created_at": "2024-02-26T04:21:18",
+        "descripcion": "Forward cause deep direction same occur use. Walk them fund history discuss trial stop. Poor hair direction recognize.",
+        "id": 1,
+        "nombre": "Jonathan Neal"
+      },
+      "deportista": {
+        "created_at": "2024-02-26T04:21:44",
+        "edad": 39,
+        "entrenamientos": [
+          
+        ],
+        "estatura": 185.0,
+        "genero": "masculino",
+        "id": 1,
+        "nombre": "Michelle Mcbride",
+        "peso": 60.0
+      },
+      "fecha": "2024-02-18T21:16:31.195975",
+      "id": 1,
+      "id_deporte": 1,
+      "id_deportista": 1
+    },
+    "log-timestamp": "2024-02-26 04:23:50.355795",
+    "message": "success",
+    "miliseconds-latency": "21.043",
+    "status": "200",
+    "status-timestamp": "2024-02-26 04:23:50.334752"
+  }
+```
