@@ -58,3 +58,8 @@ Para las rspuestas correctas se produce el siguiente log:
     "status-timestamp": "2024-02-26 04:23:50.334752"
   }
 ```
+
+## Análisis de los datos.
+
+De acuerdo a los ejemplos de logs anteriores, el valor que tendremos en cuenta es el número flotante de la llave **miliseconds-latency**
+Este valor representa los milisigendos transcurridos entre el instante en que se produce la respuesta exitosa o de error del componente MonitoreoSaludDeportistas y el instante en que se genera el log para ser visualizado por el administrador.
