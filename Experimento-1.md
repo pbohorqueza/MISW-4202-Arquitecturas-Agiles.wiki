@@ -1,4 +1,4 @@
-## Resultados experimento 1
+## Análisis y resultados experimento 1
 
 El log generado en el experimento puede ser consultado en la dirección:
 
@@ -23,7 +23,7 @@ El detalle de cada log de error tiene el siguiente formato en json:
 }
 ```
 
-Para las rspuestas correctas se produce el siguiente log:
+Para las respuestas correctas se produce el siguiente log:
 
 ```
 {
@@ -59,11 +59,23 @@ Para las rspuestas correctas se produce el siguiente log:
   }
 ```
 
-## Análisis de los datos.
+## Análisis de los resultados.
 
 De acuerdo a los ejemplos de logs anteriores, el valor que tendremos en cuenta es el número flotante de la llave **miliseconds-latency**
 Este valor representa los milisigendos transcurridos entre el instante en que se produce la respuesta exitosa o de error del componente MonitoreoSaludDeportistas y el instante en que se genera el log para ser visualizado por el administrador.
 
+Según los datos capturados, el valor máximo de la latencia fue la siguiente:
+
+latencia máxima encontrada de respuesta de error (milisegundos)
+| --
+88.46
+
+Por lo que podemos concluir que este valor es muy inferior a la medida máxima permitida, la cual es de 2000 milisegundos.
+
+
+Diagrama de disperción (respuestas con error)
+
+<img width="733" alt="grafico" src="https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/assets/142249468/a5dbdc11-4335-47a1-92ab-259b2a451405">
 
 ## Primer recorset de datos
 
