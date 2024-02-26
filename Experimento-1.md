@@ -71,8 +71,9 @@ latencia máxima encontrada de respuesta de error (milisegundos)
 
 Por lo que podemos concluir que este valor es muy inferior a la medida máxima permitida, la cual es de 2000 milisegundos.
 
+# Promedios detallados
 
-Diagrama de disperción (respuestas con error)
+## Diagrama de disperción (respuestas con error)
 
 <img width="733" alt="grafico" src="https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/assets/142249468/a5dbdc11-4335-47a1-92ab-259b2a451405">
 
