@@ -2,7 +2,10 @@
 
 
 ## **Semana 1**
- - [Historias de usuario de Arquitectura (ASR's)](./ASR-‐--Semana-1)
+ - [Historias de usuario de Arquitectura (ASR's) - Disponibilidad](./ASR-‐--Semana-1)
 
 ## **semana 5**
 - [Análisis y resultados del experimento 1](./Experimento-1)
+
+## **semana 6**
+[Historias de usuario de Arquitectura (ASR's) - Seguridad](./ASR-‐--Semana-6)
