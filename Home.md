@@ -11,6 +11,9 @@
 ## Semana 1
 [Historias de usuario de Arquitectura (ASR's)](./ASR-‐--Semana-1)
 
-## Semana 5
+## Semana 5 - Disponibilidad
 [Análisis y resultados del experimento 1](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/wiki/Experimento-1)
+
+## Semana 6 - Seguridad
+[Historias de usuario de Arquitectura (ASR's)](./ASR-‐--Semana-6)
 
