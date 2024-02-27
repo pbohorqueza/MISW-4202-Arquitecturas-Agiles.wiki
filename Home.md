@@ -9,11 +9,14 @@
 | Nicolás Potier Anzola             | n.potier@uniandes.edu.co          |
 
 ## Semana 1
-[Historias de usuario de Arquitectura (ASR's) - Disponibilidad](./ASR-‐--Semana-1)
+[Historias de usuario de Arquitectura (ASR's)](./ASR-‐--Semana-1)
+
+## Semana 2
+[Historias de usuario de Arquitectura (ASR's) - Disponibilidad](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/issues?q=is%3Aopen+is%3Aissue+label%3Adisponibilidad)
 
 ## Semana 5 - Disponibilidad
 [Análisis y resultados del experimento 1 - Disponibilidad](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/wiki/Experimento-1)
 
 ## Semana 6 - Seguridad
-[Historias de usuario de Arquitectura (ASR's) - Seguridad](./ASR-‐--Semana-6)
+[Historias de usuario de Arquitectura (ASR's) - Seguridad](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/issues?q=is%3Aopen+is%3Aissue+label%3Aseguridad)
 
