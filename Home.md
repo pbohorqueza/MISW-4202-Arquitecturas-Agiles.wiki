@@ -20,3 +20,5 @@
 ## Semana 6 - Seguridad
 [Historias de usuario de Arquitectura (ASR's) - Seguridad](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/issues?q=is%3Aopen+is%3Aissue+label%3Aseguridad)
 
+## Semana 8 - Seguridad
+[Análisis y resultados del experimento 2 - Seguridad](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/wiki/Experimento-2)
