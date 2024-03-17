@@ -2,7 +2,7 @@
 
 Link al archivo donde se pueden visualizar los registros cargados en base de datos y que son de insumo para la realización del experimento:
 
-[Usuarios Precargados](https://uniandes-my.sharepoint.com/:x:/g/personal/p_bohorqueza_uniandes_edu_co/ETCp-URBl_lBnUHCK7xVOLEBB32TZsijX1MplyIcpffIww?e=fLJuoO)
+[usuarios.precargados.xlsx](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627704/usuarios.precargados.xlsx)
 
 Allí se pueden observar la data con la que se va a realizar las pruebas de este experimento, donde de manera aleatoria se estos no cuentan con el nivel de acceso requerido para poder obtener el recurso, por lo que obtendrá un código de error 401.
 
