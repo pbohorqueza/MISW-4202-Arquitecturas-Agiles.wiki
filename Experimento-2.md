@@ -13,7 +13,7 @@ Allí se pueden observar la data con la que se va a realizar las pruebas de este
 En la realización del experimento se genera un archivo con los resultados obtenidos de cada solicitud al recurso, para un total de 1000 solicitudes y ningún usuario repitió la solicitud, y estas son presentada en los siguientes gráficos:
 
 ### Logs totales analizados en experimento
-[Resultados](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627682/request_log.json)
+[Logs](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627682/request_log.json)
 
 
 ### Solicitudes realizadas al servicio
