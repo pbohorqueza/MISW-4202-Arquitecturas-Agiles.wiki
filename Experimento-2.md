@@ -1,10 +1,31 @@
 ## Análisis y resultados experimento 2
 
-Link al archivo donde se pueden visualizar los logs previamente generados:
+Link al archivo donde se pueden visualizar los registros cargados en base de datos y que son de insumo para la realización del experimento:
 
-[Resultados](https://uniandes-my.sharepoint.com/:x:/g/personal/p_bohorqueza_uniandes_edu_co/ETCp-URBl_lBnUHCK7xVOLEBB32TZsijX1MplyIcpffIww?e=fLJuoO)
+[Usuarios Precargados](https://uniandes-my.sharepoint.com/:x:/g/personal/p_bohorqueza_uniandes_edu_co/ETCp-URBl_lBnUHCK7xVOLEBB32TZsijX1MplyIcpffIww?e=fLJuoO)
 
-Allí se pueden observar los logs generados, donde de manera aleatoría se generan errores de acceso 401.
+Allí se pueden observar la data con la que se va a realizar las pruebas de este experimento, donde de manera aleatoria se estos no cuentan con el nivel de acceso requerido para poder obtener el recurso, por lo que obtendrá un código de error 401.
+
+
+### Resultados del experimento
+
+En la realización del experimento se genera un archivo con los resultados obtenidos de cada solicitud al recurso, para un total de 1000 solicitudes y ningún usuario repitió la solicitud, y estas son presentada en los siguientes gráficos:
+
+### Resultado del experimento
+[Resultados](https://uniandes-my.sharepoint.com/:x:/r/personal/p_bohorqueza_uniandes_edu_co/Documents/[Resultados_Experimento2.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/p_bohorqueza_uniandes_edu_co/Documents/Resultados_Experimento2.xlsx?d=w44f9a930974141f99d41c22bbc5538b1&csf=1&web=1&e=Icn8wA)?d=w44f9a930974141f99d41c22bbc5538b1&csf=1&web=1&e=Icn8wA)
+
+
+### Solicitudes realizadas al servicio
+![solicitudes_http](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/assets/142164473/cec1c2e3-6819-476b-b931-f8d870ba4e60)
+
+### Diagrama de Torta de Solitudes Exitosas y Fallidas
+![porcentaje_solicitudes_http](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/assets/142164473/eb8e5d40-aed3-45b9-b368-c1cd0e79603b)
+
+### Listado de Usuario con reglas correcta e incorrecta
+
+![validacion_usuarios_tabla](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/assets/142164473/52a443f4-70f5-4842-85f1-bf4ef4ad1010)
+
+Se marca en rojo los usuarios que no tienen permiso para acceder al recurso y que trató de hacer el acceso a dicho recurso, así mismo se marca en verde los usuarios que si tienen el permiso para acceder al recurso y accedieron a este exitosamente
 
 El detalle de cada log de error tiene el siguiente formato en json:
 
