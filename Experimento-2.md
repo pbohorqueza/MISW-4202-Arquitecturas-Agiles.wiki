@@ -7,7 +7,7 @@ Link al archivo donde se pueden visualizar los usuarios y sus niveles de acceso 
 Allí se pueden observar la información con la que se va a realizar las pruebas de este experimento, donde si los usuarios no cuentan con el nivel de acceso requerido para poder obtener el recurso, se obtendrá un código de error 401.
 
 ### Logs de intentos de acceso realizados y analizados en experimento (1000 registros)
-[Resultados_Experimento_2.xlsx](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627730/Resultados_Experimento2.xlsx)
+[resultados_experimento_2.xlsx](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627730/Resultados_Experimento2.xlsx)
 
 
 ### Resultados del experimento
