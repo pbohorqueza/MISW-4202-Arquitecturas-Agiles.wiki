@@ -7,12 +7,13 @@ Link al archivo donde se pueden visualizar los registros cargados en base de dat
 Allí se pueden observar la data con la que se va a realizar las pruebas de este experimento, donde de manera aleatoria se estos no cuentan con el nivel de acceso requerido para poder obtener el recurso, por lo que obtendrá un código de error 401.
 
 
+
 ### Resultados del experimento
 
 En la realización del experimento se genera un archivo con los resultados obtenidos de cada solicitud al recurso, para un total de 1000 solicitudes y ningún usuario repitió la solicitud, y estas son presentada en los siguientes gráficos:
 
-### Resultado del experimento
-[Resultados](https://uniandes-my.sharepoint.com/:x:/r/personal/p_bohorqueza_uniandes_edu_co/Documents/[Resultados_Experimento2.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/p_bohorqueza_uniandes_edu_co/Documents/Resultados_Experimento2.xlsx?d=w44f9a930974141f99d41c22bbc5538b1&csf=1&web=1&e=Icn8wA)?d=w44f9a930974141f99d41c22bbc5538b1&csf=1&web=1&e=Icn8wA)
+### Logs totales analizados en experimento
+[Resultados]([request_log.json](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627682/request_log.json)
 
 
 ### Solicitudes realizadas al servicio
