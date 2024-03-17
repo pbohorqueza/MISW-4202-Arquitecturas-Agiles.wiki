@@ -1,13 +1,14 @@
 ## Análisis y resultados experimento 2
 
-Link al archivo donde se pueden visualizar los registros cargados en base de datos y que son de insumo para la realización del experimento:
+Link al archivo donde se pueden visualizar los usuarios y sus niveles de acceso creados para el experimento (72 usuarios):
 
-[usuarios.precargados.xlsx](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627704/usuarios.precargados.xlsx)
+[usuarios.precargados.xlsx](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627725/usuarios.precargados.xlsx)
 
-Allí se pueden observar la data con la que se va a realizar las pruebas de este experimento, donde de manera aleatoria se estos no cuentan con el nivel de acceso requerido para poder obtener el recurso, por lo que obtendrá un código de error 401.
+Allí se pueden observar la información con la que se va a realizar las pruebas de este experimento, donde si los usuarios no cuentan con el nivel de acceso requerido para poder obtener el recurso, se obtendrá un código de error 401.
 
-### Logs totales analizados en experimento
-[Logs](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627682/request_log.json)
+### Logs de intentos de acceso realizados y analizados en experimento (1000 registros)
+[Resultados_Experimento_2.xlsx](https://github.com/pbohorqueza/MISW-4202-Arquitecturas-Agiles/files/14627730/Resultados_Experimento2.xlsx)
+
 
 ### Resultados del experimento
 
